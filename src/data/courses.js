@@ -230,6 +230,15 @@ export const courses = [
     cardDesc: 'Azure notes from Harshit — 18 days for interview preparation.',
     brand: 'Azure by Harshit',
   },
+  {
+    slug: 'application-insights',
+    mdFile: 'application-insights-interview-guide.md',
+    num: '25',
+    category: 'cloud-devops',
+    cardTitle: 'App Insight',
+    cardDesc: 'Revision — Application Insights telemetry, ASP.NET Core, Live Metrics, KQL, alerts, and distributed tracing.',
+    brand: 'App Insight — Revision Notes',
+  },
 ];
 
 const markdownModules = import.meta.glob('../../MarkDownFormat/*.md', {
