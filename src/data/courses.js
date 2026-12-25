@@ -239,6 +239,24 @@ export const courses = [
     cardDesc: '25-part series — VNet, CIDR, NSG, VM vs App Service, Private Endpoint, App Gateway, WAF, peering, DDoS (.NET).',
     brand: 'Azure Networking Tutorial For .NET Developers',
   },
+  {
+    slug: 'azure-app-service-tutorial',
+    mdFile: 'azure-app-service-tutorial.md',
+    num: '27',
+    category: 'cloud-devops',
+    cardTitle: 'Azure App Service',
+    cardDesc: '21-part series — plans, deploy .NET, slots, Docker/ACR, private access, monitoring, CI/CD (Harshalkumar Jain).',
+    brand: 'Azure App Service Tutorial',
+  },
+  {
+    slug: 'azure-api-management-tutorial',
+    mdFile: 'azure-api-management-tutorial.md',
+    num: '28',
+    category: 'cloud-devops',
+    cardTitle: 'Azure API Management',
+    cardDesc: '15-part series — gateway, products, subscriptions, policies, JWT, rate limit, VNet internal/external (Harshalkumar Jain).',
+    brand: 'Azure API Management Tutorial',
+  },
 ];
 
 const markdownModules = import.meta.glob('../../MarkDownFormat/*.md', {
