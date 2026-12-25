@@ -78,15 +78,6 @@ export const courses = [
     brand: 'Aspnet Core Mvc Interview Roadmap',
   },
   {
-    slug: 'azure',
-    mdFile: 'azure-interview-roadmap.md',
-    num: '07',
-    category: 'cloud-devops',
-    cardTitle: 'Azure',
-    cardDesc: 'Azure compute, storage, networking, identity, monitoring, and cloud architecture.',
-    brand: 'Azure Interview Roadmap',
-  },
-  {
     slug: 'react',
     mdFile: 'react-interview-roadmap.md',
     num: '09',
