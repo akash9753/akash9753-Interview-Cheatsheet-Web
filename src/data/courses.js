@@ -239,6 +239,15 @@ export const courses = [
     cardDesc: 'Revision — Application Insights telemetry, ASP.NET Core, Live Metrics, KQL, alerts, and distributed tracing.',
     brand: 'App Insight — Revision Notes',
   },
+  {
+    slug: 'azure-networking-dotnet',
+    mdFile: 'azure-networking-dotnet-tutorial.md',
+    num: '26',
+    category: 'cloud-devops',
+    cardTitle: 'Azure Networking',
+    cardDesc: '25-part series — VNet, CIDR, NSG, VM vs App Service, Private Endpoint, App Gateway, WAF, peering, DDoS (.NET).',
+    brand: 'Azure Networking Tutorial For .NET Developers',
+  },
 ];
 
 const markdownModules = import.meta.glob('../../MarkDownFormat/*.md', {
