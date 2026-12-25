@@ -1,4 +1,4 @@
-<h1 style="color:#2563eb;">Azure by Harshit</h1>
+<h1 style="color:#2563eb;">Azure by Harshit Online Paid Course</h1>
 
 ## Goal
 

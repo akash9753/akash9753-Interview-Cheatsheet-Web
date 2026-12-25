@@ -226,9 +226,9 @@ export const courses = [
     mdFile: 'azure-by-harshit.md',
     num: '24',
     category: 'cloud-devops',
-    cardTitle: 'Azure by Harshit',
+    cardTitle: 'Azure by Harshit Online Paid Course',
     cardDesc: 'Azure notes from Harshit — 18 days for interview preparation.',
-    brand: 'Azure by Harshit',
+    brand: 'Azure by Harshit Online Paid Course',
   },
   {
     slug: 'application-insights',
