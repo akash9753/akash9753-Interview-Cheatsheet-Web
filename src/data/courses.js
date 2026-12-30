@@ -257,6 +257,15 @@ export const courses = [
     cardDesc: '15-part series — gateway, products, subscriptions, policies, JWT, rate limit, VNet internal/external (Harshalkumar Jain).',
     brand: 'Azure API Management Tutorial',
   },
+  {
+    slug: 'azure-ad-oauth-tutorial',
+    mdFile: 'azure-ad-oauth-tutorial.md',
+    num: '29',
+    category: 'cloud-devops',
+    cardTitle: 'Azure AD OAuth 2.0',
+    cardDesc: '32-part series — OAuth2, JWT, Entra tenant, ASP.NET Core auth, Web API, client credentials, MSAL, Graph API (Harshalkumar Jain).',
+    brand: 'Azure AD Authentication (OAuth 2.0) Tutorial',
+  },
 ];
 
 const markdownModules = import.meta.glob('../../MarkDownFormat/*.md', {
